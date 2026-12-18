@@ -1,0 +1,1 @@
+Inoffizielles Fanprojekt. Du brauchst das Originalspiel, seine Daten sind nicht enthalten. [Repo](https://github.com/Ralf1108/Schicksalsschmiede) · [Webseite](https://ralf1108.github.io/Schicksalsschmiede/) · [Erweiterung laden](https://github.com/Ralf1108/Schicksalsschmiede/releases/latest)

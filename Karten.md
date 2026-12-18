@@ -1,0 +1,188 @@
+# Karten: Stadtplan, Dungeon, Kämpfe
+
+Karten sind Textdateien im Ordner `orte/`. Jede Karte ist aus Zeichen gemalt: **16 Zeilen mit je 16 Zeichen**. Norden ist oben. Gezählt wird ab 0 von links oben: x nach rechts, y nach unten.
+
+Am schnellsten geht es, eine Karte der Vorlage zu ändern.
+
+![Die Karte des Kellers im Editor](bilder/karte-keller.png)
+
+## Felder mit Namen
+
+Statt Felder abzuzählen, gibst du ihnen einen Namen. Unter `felder` steht links ein **kleiner Buchstabe oder eine Ziffer aus dem Plan** oder die **Lage** `"x,y"`:
+
+```json
+  "felder": {
+    "e": "eingang",
+    "f": "fackel",
+    "k": {"name": "kiste", "art": "truhe"},
+    "5,2": "spinnen"
+  }
+```
+
+Im Skript heißt das Feld dann einfach `stelle fackel`, `truhe kiste`, `eingang eingang, nord`.
+
+Mit `art` liegt dort etwas anderes als ein Gang: `truhe`, `tür`, `säule`, `geheimwand`, `treppe_hinab`, `treppe_hinauf`.
+
+Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
+
+## Stadtplan
+
+```json
+{
+  "plan": [
+    ",,,,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,",
+    ",,,,a.b,,,,,,,,,",
+    ",,,,,.W,,,,,,,,,",
+    ",,c,H..1.K,,,,,,",
+    ",,,......p.a,,,,",
+    ",,,,b..T,,,,,,,,",
+    ",,,,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,"
+  ],
+  "felder": {"p": "platz", "1": "brunnen"},
+  "gebäude": {
+    "W": {"art": "sonder", "nummer": 1, "name": "Haus der Witwe"},
+    "H": {"art": "herberge", "name": "Zur alten Birke"},
+    "K": {"art": "krämer", "name": "Krämerladen"},
+    "T": {"art": "kneipe", "name": "Zum trockenen Krug"}
+  },
+  "haustür": ["„Wir kaufen nichts!“", "Niemand öffnet."],
+  "gerüchte": ["Im Keller der Witwe soll es spuken."]
+}
+```
+
+| Zeichen | Feld |
+|---|---|
+| `.` | Straße, nur hier kann man gehen |
+| `,` | Wiese |
+| `~` | Wasser |
+| `a` `b` `c` `d` | Wohnhaus in vier Formen |
+| `A` bis `Z` | Gebäude, erklärt unter `gebäude` |
+| Ziffern, übrige Kleinbuchstaben | Felder mit Namen |
+
+| `art` des Gebäudes | Was es ist |
+|---|---|
+| `herberge`, `kneipe`, `schmied`, `heiler` | wie im Spiel, sofort benutzbar |
+| `krämer`, `waffenhändler`, `kräuterhändler` | Läden mit Waren und Preisen des Spiels |
+| `tempel` | dazu `"gott": "peraine"` |
+| `markt` | Marktplatz |
+| `wegweiser` | Ausgang der Stadt. Wohin, steht im Skript beim Weg, siehe [Welt und Reisen](Welt-und-Reisen) |
+| `sonder` | eigenes Gebäude. Was darin geschieht, steht im Skript unter `gebäude "Name"`. Braucht `"nummer"` |
+
+- Jedes Gebäude muss an eine Straße grenzen.
+- `haustür`: zwei Antworten an gewöhnlichen Wohnhäusern, jemand ist da und niemand ist da.
+- `gerüchte`: 1 bis 10 Sätze, die man in der Kneipe hört.
+
+## Dungeon
+
+```json
+{
+  "name": "Der Keller der Witwe",
+  "ebenen": [
+    [
+      "################",
+      "#k....#####Gh###",
+      "#####.#####r####",
+      "#.....D..##.####",
+      "#.###.##.##.####",
+      "#.###.##.D...z##",
+      "#.....##.#######",
+      "########s#######",
+      "########f#######",
+      "########e#######",
+      "########t#######",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################"
+    ]
+  ],
+  "felder": {
+    "e": "eingang",
+    "s": "spuren",
+    "f": "fackel",
+    "k": {"name": "kiste", "art": "truhe"},
+    "t": {"name": "treppe", "art": "treppe_hinauf"},
+    "z": "zeichen",
+    "r": "tafel",
+    "h": {"name": "schatz", "art": "truhe"},
+    "5,2": "spinnen", "5,4": "vor_den_spinnen"
+  },
+  "tore": [{"feld": "treppe", "bild": "nord"}],
+  "türen": [
+    {"feld": [9, 5], "einschlagen": 15, "schloss": 2, "foramen": 2}
+  ],
+  "kämpfe": [
+    {
+      "nummer": 1,
+      "feld": "spinnen", "flucht": "vor_den_spinnen", "fluchtblick": "süd",
+      "ap": 10,
+      "kampfplatz": 203,
+      "gegner": ["höhlenspinne_stufe_1", "höhlenspinne_stufe_1"]
+    }
+  ]
+}
+```
+
+| Zeichen | Feld |
+|---|---|
+| `#` | Wand |
+| `.` | Gang |
+| `D` | Tür |
+| `v` `^` | Treppe hinab, hinauf |
+| `B` | Säule, versperrt den Weg |
+| `C` | Truhe, ihr Inhalt steht im Skript bei `truhe` |
+| `G` | Geheimwand: sieht aus wie eine Wand, das Skript kann sie öffnen |
+| Ziffern, Kleinbuchstaben außer `v` | Felder mit Namen |
+
+| Schlüssel | Bedeutung |
+|---|---|
+| `name` | Anzeige im Spiel |
+| `ebenen` | 1 bis 15 Karten, Ebene 0 ist die oberste |
+| `türen` | **verschlossene** Türen. Jede Tür ohne Eintrag geht einfach auf |
+| `treppen` | Treppen zwischen zwei Ebenen: `feld`, `bild`, `ziel`, `zielblick` |
+| `tore` | Treppen, die nur so aussehen, etwa der Ausgang. Was geschieht, sagt das Skript mit `ausgang treppe` |
+| `kämpfe` | siehe unten |
+
+**Verschlossene Türen:** `einschlagen` ist die nötige Körperkraft, `schloss` und `foramen` sind die Erschwernis beim Schlösserknacken und beim Zauber Foramen. Das Spiel bietet alle drei Wege selbst an.
+
+**Mehrere Ebenen:** Dann steht bei jeder Lage die Ebene vorn: `"0,5,2"` und `[0, 9, 5]` statt `"5,2"` und `[9, 5]`.
+
+**Wände:** Im Skript wählt `bilder holz`, `bilder marmor` oder `bilder stein` das Aussehen.
+
+## Kämpfe
+
+Ein Kampf im Dungeon beginnt, wenn die Gruppe sein Feld betritt:
+
+| Schlüssel | Bedeutung |
+|---|---|
+| `nummer` | 1 bis 257, im Abenteuer nur einmal |
+| `feld` | hier beginnt der Kampf |
+| `flucht`, `fluchtblick` | dort steht die Gruppe nach einer Flucht |
+| `ap` | Abenteuerpunkte für den Sieg |
+| `kampfplatz` | Gelände des Spiels, 1 bis 251. Gut für Dungeons: 203, 101, 127 |
+| `gegner` | 1 bis 20 Namen aus `monster.…`, ohne `monster.`, auch eigene Monster |
+| `beute` | Gegenstände nach dem Sieg, ohne `gegenstände.` |
+| `geld` | zum Beispiel `{"dukaten": 1, "silber": 8}` |
+
+Was vor dem Kampf gesagt wird, steht im Skript:
+
+```
+dungeon keller "keller"
+  kampftext (kampf)                   # kampf ist die Nummer aus der Karte
+    wenn kampf = 1
+      ausgabe "Aus dem Dunkel krabbeln Spinnen!"
+```
+
+Kämpfe außerhalb eines Dungeons stehen in `allgemein/kaempfe.json`, ohne `feld`, `flucht` und `ap`. Das Skript beginnt sie mit `kampf(nummer)`.
+
+**Ausführlich:** [daten.md im Repo](https://github.com/Ralf1108/Schicksalsschmiede/blob/modularisierung/docs/dsa-script/daten.md)
