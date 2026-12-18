@@ -21,7 +21,7 @@ Statt Felder abzuzählen, gibst du ihnen einen Namen. Unter `felder` steht links
 
 Im Skript heißt das Feld dann einfach `stelle fackel`, `truhe kiste`, `eingang eingang, nord`.
 
-Mit `art` liegt dort etwas anderes als ein Gang: `truhe`, `tür`, `säule`, `geheimwand`, `treppe_hinab`, `treppe_hinauf`.
+Mit `art` liegt dort etwas anderes als ein Gang: `truhe`, `tür`, `säule`, `geheimwand`, `treppe_hinab`, `treppe_hinauf`, `ausgang`. Ein `ausgang` sieht aus wie eine Treppe und führt hinaus, ohne weitere Zeile im Skript.
 
 Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
 
@@ -49,7 +49,7 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
   ],
   "felder": {"p": "platz", "1": "brunnen"},
   "gebäude": {
-    "W": {"art": "sonder", "nummer": 1, "name": "Haus der Witwe"},
+    "W": {"art": "sonder", "name": "Haus der Witwe"},
     "H": {"art": "herberge", "name": "Zur alten Birke"},
     "K": {"art": "krämer", "name": "Krämerladen"},
     "T": {"art": "kneipe", "name": "Zum trockenen Krug"}
@@ -75,7 +75,7 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
 | `tempel` | dazu `"gott": "peraine"` |
 | `markt` | Marktplatz |
 | `wegweiser` | Ausgang der Stadt. Wohin, steht im Skript beim Weg, siehe [Welt und Reisen](Welt-und-Reisen) |
-| `sonder` | eigenes Gebäude. Was darin geschieht, steht im Skript unter `gebäude "Name"`. Braucht `"nummer"` |
+| `sonder` | eigenes Gebäude. Was darin geschieht, steht im Skript unter `gebäude "Name"` |
 
 - Jedes Gebäude muss an eine Straße grenzen.
 - `haustür`: zwei Antworten an gewöhnlichen Wohnhäusern, jemand ist da und niemand ist da.
@@ -111,13 +111,12 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
     "s": "spuren",
     "f": "fackel",
     "k": {"name": "kiste", "art": "truhe"},
-    "t": {"name": "treppe", "art": "treppe_hinauf"},
+    "t": {"name": "treppe", "art": "ausgang"},
     "z": "zeichen",
     "r": "tafel",
     "h": {"name": "schatz", "art": "truhe"},
     "5,2": "spinnen"
   },
-  "tore": [{"feld": "treppe", "bild": "nord"}],
   "türen": [
     {"feld": [9, 5], "einschlagen": 15, "schloss": 2, "foramen": 2}
   ],
@@ -126,8 +125,7 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
       "nummer": 1,
       "feld": "spinnen",
       "ap": 10,
-      "kampfplatz": 203,
-      "gegner": ["höhlenspinne_stufe_1", "höhlenspinne_stufe_1"]
+      "gegner": ["monster.höhlenspinne_stufe_1", "monster.höhlenspinne_stufe_1"]
     }
   ]
 }
@@ -150,14 +148,13 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
 | `ebenen` | 1 bis 15 Karten, Ebene 0 ist die oberste |
 | `türen` | **verschlossene** Türen. Jede Tür ohne Eintrag geht einfach auf |
 | `treppen` | Treppen zwischen zwei Ebenen: `feld`, `bild`, `ziel`, `zielblick` |
-| `tore` | Treppen, die nur so aussehen, etwa der Ausgang. Was geschieht, sagt das Skript mit `ausgang treppe` |
 | `kämpfe` | siehe unten |
 
 **Verschlossene Türen:** `einschlagen` ist die nötige Körperkraft, `schloss` und `foramen` sind die Erschwernis beim Schlösserknacken und beim Zauber Foramen. Das Spiel bietet alle drei Wege selbst an.
 
 **Mehrere Ebenen:** Dann steht bei jeder Lage die Ebene vorn: `"0,5,2"` und `[0, 9, 5]` statt `"5,2"` und `[9, 5]`. Dasselbe gilt im Skript: `stelle 8,7` bei einer Ebene, sonst `stelle 0,8,7`.
 
-**Wände:** Im Skript wählt `bilder holz`, `bilder marmor` oder `bilder stein` das Aussehen.
+**Wände:** Im Skript wählt `wände holz`, `wände marmor` oder `wände stein` das Aussehen.
 
 ## Kämpfe
 
@@ -169,9 +166,9 @@ Ein Kampf im Dungeon beginnt, wenn die Gruppe sein Feld betritt:
 | `feld` | hier beginnt der Kampf |
 | `flucht` | dort steht die Gruppe nach einer Flucht. Ohne Angabe: das Feld, von dem sie kam |
 | `ap` | Abenteuerpunkte für den Sieg |
-| `kampfplatz` | Gelände des Spiels, 1 bis 251. Gut für Dungeons: 203, 101, 127 |
-| `gegner` | 1 bis 20 Namen aus `monster.…`, ohne `monster.`, auch eigene Monster |
-| `beute` | Gegenstände nach dem Sieg, ohne `gegenstände.` |
+| `kampfplatz` | freiwillig: Gelände des Spiels, etwa `kampfplätze.dungeon_gewölbe`, oder eine Nummer von 1 bis 251. Ohne Angabe ein Raum im Dungeon |
+| `gegner` | 1 bis 20 Namen wie im Skript, `monster.oger`, auch eigene Monster |
+| `beute` | Gegenstände nach dem Sieg, wie im Skript: `gegenstände.heiltrank` |
 | `geld` | zum Beispiel `{"dukaten": 1, "silber": 8}` |
 
 Was vor dem Kampf gesagt wird, steht im Skript:

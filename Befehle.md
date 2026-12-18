@@ -48,7 +48,7 @@ antwort = frage("Was tut ihr?", "Still stehen und lauschen", "Laut rufen")
 | `schaden_gruppe punkte`, `heilung_gruppe punkte` | ebenso für alle |
 | `astral_verlust held, punkte` | Held verliert Astralpunkte |
 | `ap held, punkte`, `ap_jeder punkte` | Abenteuerpunkte |
-| `held.le[held]`, `held.ae[held]`, `held.stufe[held]` | Werte lesen: Lebenspunkte, Astralpunkte, Stufe |
+| `wer.le`, `wer.ae`, `wer.stufe`, `wer.talent[talente.klettern]` | Werte eines Helden lesen: Lebenspunkte, Astralpunkte, Stufe, ein Talent. `wer` ist der Name, der den Helden hält, etwa aus `für jeden wer` |
 
 ## Gegenstände und Geld
 
@@ -66,7 +66,7 @@ antwort = frage("Was tut ihr?", "Still stehen und lauschen", "Laut rufen")
 
 | Befehl | Wirkung |
 |---|---|
-| `kampf(nummer)` | beginnt einen Kampf aus der Karte. 0 = gewonnen, 1 = verloren, 2 = geflohen |
+| `kampf(nummer)` | beginnt einen Kampf aus der Karte und liefert den Ausgang: `wenn kampf(2) = kampfausgang.gewonnen`, auch `.verloren` und `.geflohen` |
 
 Kämpfe auf einem Feld im Dungeon beginnen von selbst, siehe [Karten](Karten#kämpfe).
 

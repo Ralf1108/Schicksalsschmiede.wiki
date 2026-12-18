@@ -82,9 +82,11 @@ sonst
 | `=`, `!=`, `<`, `>`, `<=`, `>=` | vergleichen |
 | `+ - * / %` | rechnen |
 | `für jeden held` | Schleife über alle lebenden Helden |
+| `held.le`, `held.ae`, `held.talent[talente.klettern]` | Wert eines Helden: mit Punkt an dem Namen, der den Helden hält, hier `held` |
 | `für i von 1 bis 3` | Schleife mit Zähler |
 | `solange bedingung` | Schleife, solange etwas gilt |
-| `zurück` | beendet den Block. `zurück 1` im `gebäude`: die Gruppe bleibt draußen |
+| `zurück` | beendet den Block |
+| `bleibt_draußen` | im `gebäude`: beendet den Block, die Gruppe geht nicht hinein |
 
 ## Befehle
 

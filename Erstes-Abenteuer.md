@@ -60,7 +60,7 @@ In `orte/dorf.json` steht der Plan. In Zeile 5 des Plans (ab 0 gezählt) steht g
 Darunter, bei `"gebäude"`, erklärst du das `M`:
 
 ```
-    "M": {"art": "sonder", "nummer": 2, "name": "Haus des Müllers"},
+    "M": {"art": "sonder", "name": "Haus des Müllers"},
 ```
 
 `sonder` heißt: ein eigenes Gebäude. Was darin geschieht, bestimmt dein Skript.
@@ -79,7 +79,7 @@ Und im Block `ort dorf` das Gespräch:
   gebäude "Haus des Müllers"
     wenn mehl_bekommen
       ausgabe "„Mehr kann ich euch nicht geben“, brummt der Müller."
-      zurück 1
+      zurück
     antwort = frage("Der Müller mustert euch. „Was wollt ihr?“", "Um Essen bitten", "Wieder gehen")
     wenn antwort = 1
       held = bester_held(talente.feilschen)
@@ -89,7 +89,6 @@ Und im Block `ort dorf` das Gespräch:
         ausgabe format("%s findet die richtigen Worte. Der Müller gibt euch ein Proviantpaket.", name(held))
       sonst
         ausgabe "„Bettler habe ich genug“, knurrt der Müller."
-    zurück 1
 ```
 
 | Zeile | Bedeutung |
@@ -98,7 +97,7 @@ Und im Block `ort dorf` das Gespräch:
 | `bester_held(talente.feilschen)` | der Held mit dem höchsten Wert im Feilschen |
 | `talentprobe(held, talent, 0)` | würfelt wie im Spiel. Größer als 0 heißt gelungen. Die 0 ist die Erschwernis |
 | `format("%s …", name(held))` | setzt den Namen des Helden in den Text |
-| `zurück 1` | beendet den Besuch, die Gruppe steht wieder vor dem Haus |
+| `zurück` | beendet den Besuch vorzeitig. Am Ende des Blocks steht die Gruppe wieder vor dem Haus |
 
 Speichern, zum neuen Haus laufen, anklopfen.
 

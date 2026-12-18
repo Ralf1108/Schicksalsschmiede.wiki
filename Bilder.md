@@ -26,8 +26,8 @@ Eigene Bilder sind normale **PNG-Dateien** im Ordner `bilder/` deines Abenteuers
 | **Porträt** für Gespräche und Begleiter | `gesicht ressourcen.x` | 32 × 32 | werden an die 32 Porträtfarben des Spiels angepasst |
 | **Gegenstand** im Gepäck | `icon ressourcen.x` im Block `gegenstand` | 16 × 16, durchsichtig erlaubt | werden an die Farben des Spiels angepasst |
 | **Landkarte** | `karte ressourcen.x`, oben im Skript | 320 × 200 | höchstens 31 |
-| **Wände** im Dungeon | `bilder marmor ressourcen.wand` | ein Ordner mit PNG | siehe unten |
-| **Häuser einer Stadt** | `"bilder": "ordner"` im Stadtplan | ein Ordner mit PNG | siehe unten |
+| **Wände** im Dungeon | `wände marmor ressourcen.wand` | ein Ordner mit PNG | siehe unten |
+| **Häuser einer Stadt** | `"häuser": "ordner"` im Stadtplan | ein Ordner mit PNG | siehe unten |
 
 Das Spiel von 1992 zeigt 256 Farben auf 320 × 200 Punkten. Darum sind die Bilder klein und die Farben begrenzt.
 

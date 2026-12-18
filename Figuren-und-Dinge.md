@@ -64,7 +64,7 @@ monster spinnenmutter "Spinnenmutter"
   beute gegenstände.amulett_einfach    # liegt nach dem Sieg bereit, mehrere mit Komma
 ```
 
-In der Karte steht es wie die Monster des Spiels in einem Kampf: `"gegner": ["spinnenmutter"]`.
+In der Karte steht es wie die Monster des Spiels in einem Kampf: `"gegner": ["monster.spinnenmutter"]`.
 
 - Ohne Zeile gilt der Wert des Vorbilds.
 - **Nicht möglich** sind eigene Figuren im Kampf: Das Monster sieht aus wie sein Vorbild.
