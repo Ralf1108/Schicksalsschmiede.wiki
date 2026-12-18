@@ -105,7 +105,7 @@ Alles, was das Spiel kennt, hat einen festen Namen in einer Gruppe:
 | Gruppe | Beispiel |
 |---|---|
 | `gegenstände.` | `gegenstände.seil`, `gegenstände.heiltrank` |
-| `talente.` | `talente.klettern`, `talente.sinnesschaerfe` |
+| `talente.` | `talente.klettern`, `talente.sinnesschärfe` |
 | `zauber.` | `zauber.odem_arcanum` |
 | `eigenschaften.` | `eigenschaften.gewandtheit` |
 | `monster.` | `monster.oger`, `monster.skelett_stufe_1` |
@@ -150,7 +150,7 @@ Hier verrechnet man sich leicht. Darum gibt es fertige Befehle:
 | 15 Dukaten geben | `gib_geld dukaten(15)` |
 | 5 Silber verlangen | `wenn bezahle(silber(5))` … `sonst` zu wenig Geld |
 | Gegenstand abgeben | `wenn nimm_gruppe(gegenstände.weinflasche)` … `sonst` niemand hat einen |
-| Irgendein Held schafft es | `held = gruppenprobe(talente.sinnesschaerfe, 0)`, dann `wenn held >= 0` |
+| Irgendein Held schafft es | `held = gruppenprobe(talente.sinnesschärfe, 0)`, dann `wenn held >= 0` |
 | Jeder Held muss es schaffen | `für jeden held` und darin `wenn talentprobe(held, talente.klettern, 2) <= 0` |
 | Der Beste versucht es | `talentprobe(bester_held(talente.feilschen), talente.feilschen, 0)` |
 | Nachts | `wenn stunde() >= 20 oder stunde() < 6` |
@@ -170,7 +170,7 @@ dungeon keller "keller"
   truhe schatz
     schloss 3                         # Erschwernis beim Knacken
     inhalt schatz
-    geld 250                          # in Hellern
+    geld silber(25)                   # ohne dukaten() oder silber() in Hellern
     ap 5                              # Abenteuerpunkte
 ```
 

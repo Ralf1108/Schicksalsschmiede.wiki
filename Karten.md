@@ -115,7 +115,7 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
     "z": "zeichen",
     "r": "tafel",
     "h": {"name": "schatz", "art": "truhe"},
-    "5,2": "spinnen", "5,4": "vor_den_spinnen"
+    "5,2": "spinnen"
   },
   "tore": [{"feld": "treppe", "bild": "nord"}],
   "türen": [
@@ -124,7 +124,7 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
   "kämpfe": [
     {
       "nummer": 1,
-      "feld": "spinnen", "flucht": "vor_den_spinnen", "fluchtblick": "süd",
+      "feld": "spinnen",
       "ap": 10,
       "kampfplatz": 203,
       "gegner": ["höhlenspinne_stufe_1", "höhlenspinne_stufe_1"]
@@ -155,7 +155,7 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
 
 **Verschlossene Türen:** `einschlagen` ist die nötige Körperkraft, `schloss` und `foramen` sind die Erschwernis beim Schlösserknacken und beim Zauber Foramen. Das Spiel bietet alle drei Wege selbst an.
 
-**Mehrere Ebenen:** Dann steht bei jeder Lage die Ebene vorn: `"0,5,2"` und `[0, 9, 5]` statt `"5,2"` und `[9, 5]`.
+**Mehrere Ebenen:** Dann steht bei jeder Lage die Ebene vorn: `"0,5,2"` und `[0, 9, 5]` statt `"5,2"` und `[9, 5]`. Dasselbe gilt im Skript: `stelle 8,7` bei einer Ebene, sonst `stelle 0,8,7`.
 
 **Wände:** Im Skript wählt `bilder holz`, `bilder marmor` oder `bilder stein` das Aussehen.
 
@@ -167,7 +167,7 @@ Ein Kampf im Dungeon beginnt, wenn die Gruppe sein Feld betritt:
 |---|---|
 | `nummer` | 1 bis 257, im Abenteuer nur einmal |
 | `feld` | hier beginnt der Kampf |
-| `flucht`, `fluchtblick` | dort steht die Gruppe nach einer Flucht |
+| `flucht` | dort steht die Gruppe nach einer Flucht. Ohne Angabe: das Feld, von dem sie kam |
 | `ap` | Abenteuerpunkte für den Sieg |
 | `kampfplatz` | Gelände des Spiels, 1 bis 251. Gut für Dungeons: 203, 101, 127 |
 | `gegner` | 1 bis 20 Namen aus `monster.…`, ohne `monster.`, auch eigene Monster |
