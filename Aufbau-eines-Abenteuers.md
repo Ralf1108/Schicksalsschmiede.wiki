@@ -1,5 +1,3 @@
-# Aufbau eines Abenteuers
-
 Ein Abenteuer ist ein Ordner. Die Unterordner sind fest, die Namen deiner eigenen Dateien darin sind frei.
 
 ```

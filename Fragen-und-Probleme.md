@@ -1,5 +1,3 @@
-# Fragen und Probleme
-
 ## Einrichten
 
 **„Der Ordner der Schicksalsklinge ist nicht gefunden“**

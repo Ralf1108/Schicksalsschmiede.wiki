@@ -1,5 +1,3 @@
-# Schnellstart
-
 Für Windows. Du brauchst drei Dinge, kein Git und keinen Compiler.
 
 ## 1. Einrichten (einmal)
