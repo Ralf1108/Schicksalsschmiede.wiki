@@ -4,9 +4,9 @@ Du kennst **Das Schwarze Auge: Die Schicksalsklinge** (1992) und willst ein eige
 
 ## Zwei Wege, dasselbe Ergebnis
 
-**Mit VS Code** und der Erweiterung „DSA Script“: der bequemste Weg. Links dein Skript, rechts das Spiel in einem eigenen Fenster. Du speicherst, und die Änderung ist im Spiel. → [Schnellstart](Schnellstart)
+**Mit VS Code** und der Erweiterung „DSA Script“: der bequemste Weg. Das Spiel läuft in einem eigenen Fenster daneben, du speicherst, und die Änderung ist im Spiel. Der Editor kennt alle Namen des Spiels: Tippst du `monster.`, zeigt er die Monster mit Figur und Werten. → [Schnellstart](Schnellstart)
 
-![VS Code mit dem Skript eines Abenteuers, daneben das laufende Spiel](bilder/vscode-und-spiel.png)
+![VS Code mit einem Abenteuer: links die Ordner, in der Mitte das Skript, rechts die Hilfe zur Höhlenspinne mit ihrer Figur und ihren Werten](bilder/vscode-editor.png)
 
 **Im Browser**, ohne etwas zu installieren: links das Spiel, rechts der Editor mit allen Dateien deines Abenteuers. Hier zeigt der Editor gerade die Stelle, die im Spiel läuft. → [Im Browser](Im-Browser)
 
@@ -52,7 +52,7 @@ Ganz ohne Installation? Der [Editor im Browser](Im-Browser) genügt zum Ausprobi
 | [Figuren und Dinge](Figuren-und-Dinge) | eigene Gegenstände, Begleiter, Monster |
 | [Bilder](Bilder) | eigene Ortsbilder, Porträts, Gegenstände, Wände |
 | [Texte und Sprachen](Texte-und-Sprachen) | Texte sammeln und übersetzen |
-| [Prüfen und Testen](Pruefen-und-Testen) | Fehler finden, ohne alles durchzuspielen |
+| [Prüfen und Testen](Prüfen-und-Testen) | Fehler finden, ohne alles durchzuspielen |
 | [Im Browser](Im-Browser) | schreiben und spielen ohne Installation |
 | [Weitergeben](Weitergeben) | dein Abenteuer als ZIP |
 | [Grenzen](Grenzen) | was noch nicht geht |

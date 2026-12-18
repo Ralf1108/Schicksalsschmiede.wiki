@@ -18,7 +18,7 @@
 - [Texte und Sprachen](Texte-und-Sprachen)
 
 **Fertig machen**
-- [Prüfen und Testen](Pruefen-und-Testen)
+- [Prüfen und Testen](Prüfen-und-Testen)
 - [Weitergeben](Weitergeben)
 
 **Nachschlagen**

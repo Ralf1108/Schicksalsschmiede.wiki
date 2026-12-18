@@ -33,3 +33,7 @@ Haben Mitspieler schon Spielstände, sollen die nach deiner Änderung weiter geh
 - Benennst du einen Merker um oder entfernst ihn, zähl die `version` im Skript hoch und beschreib in einem Block `umstellung`, was mit alten Spielständen geschehen soll.
 
 Einzelheiten: [spielstaende.md im Repo](https://github.com/Ralf1108/Schicksalsschmiede/blob/modularisierung/docs/dsa-script/spielstaende.md).
+
+## Zeig es her
+
+Stell dein Abenteuer in den [Diskussionen](https://github.com/Ralf1108/Schicksalsschmiede/discussions) vor, mit dem ZIP zum Herunterladen.

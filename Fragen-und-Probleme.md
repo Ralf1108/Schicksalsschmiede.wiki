@@ -45,3 +45,10 @@ Der Browser merkt sich den letzten Stand, aber nur, solange seine Daten nicht ge
 
 **Die Seite will meinen Spielordner**
 Sie braucht die Dateien deines Spiels, um es zu zeigen. Sie bleiben in deinem Browser und werden nicht hochgeladen.
+
+## Hilfe holen, Fehler melden
+
+- **Frage oder Idee:** in den [Diskussionen](https://github.com/Ralf1108/Schicksalsschmiede/discussions). Dort kannst du auch dein Abenteuer vorstellen.
+- **Fehler im Spiel, in der Prüfung oder im Editor:** als [Issue](https://github.com/Ralf1108/Schicksalsschmiede/issues). Hilfreich sind die Meldung der Prüfung, die Stelle im Skript und, wenn möglich, dein Abenteuer als ZIP.
+
+Für beides brauchst du ein kostenloses Konto bei GitHub.
