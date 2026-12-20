@@ -64,7 +64,7 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
 | `.` | Straße, nur hier kann man gehen |
 | `,` | Wiese |
 | `~` | Wasser |
-| `a` `b` `c` `d` | Wohnhaus in vier Formen |
+| `a` `b` `c` `d` | Wohnhaus: Steinhaus, Blockhaus, Fachwerk, Ziegeldach |
 | `A` bis `Z` | Gebäude, erklärt unter `gebäude` |
 | Ziffern, übrige Kleinbuchstaben | Felder mit Namen |
 
@@ -78,6 +78,8 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
 | `sonder` | eigenes Gebäude. Was darin geschieht, steht im Skript unter `gebäude "Name"` |
 
 - Jedes Gebäude muss an eine Straße grenzen.
+- **Aussehen:** `"aussehen": "aussehen.blockhaus"` am Gebäude nimmt eines der vier Häuser des Spiels (`steinhaus`, `blockhaus`, `fachwerk`, `ziegeldach`).
+- **Eigene Gebäudearten** stehen in `allgemein/gebaeudearten.json`, etwa `"mühle": {"wie": "sonder", "aussehen": "muehle"}`, und im Plan als `"art": "gebäudearten.mühle"`. Eigene Bilder dafür liegen in `bilder/gebaeude/muehle/` (`HOUSE1_00.png` bis `HOUSE1_19.png`). Beispiel: die Mühle im Beispielabenteuer, mehr in [daten.md](https://github.com/Ralf1108/Schicksalsschmiede/blob/modularisierung/docs/dsa-script/daten.md#gebäudearten-und-aussehen).
 - `haustür`: zwei Antworten an gewöhnlichen Wohnhäusern, jemand ist da und niemand ist da.
 - `gerüchte`: 1 bis 10 Sätze, die man in der Kneipe hört.
 
