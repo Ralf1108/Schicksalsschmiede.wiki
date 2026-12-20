@@ -28,6 +28,7 @@ Eigene Bilder sind normale **PNG-Dateien** im Ordner `bilder/` deines Abenteuers
 | **Landkarte** | `karte ressourcen.x`, oben im Skript | 320 × 200 | höchstens 31 |
 | **Wände** im Dungeon | `wände marmor ressourcen.wand` | ein Ordner mit PNG | siehe unten |
 | **Häuser einer Stadt** | `"häuser": "ordner"` im Stadtplan | ein Ordner mit PNG | siehe unten |
+| **Ein einzelnes Haus** | Gebäudeart mit `"aussehen"`, siehe [Karten](Karten) | `vorne.png` und `seite.png`, am besten 340 × 230, Haus füllt das ganze Bild | beliebig, Rechtsklick rechnet daraus die 20 Bilder |
 
 Das Spiel von 1992 zeigt 256 Farben auf 320 × 200 Punkten. Darum sind die Bilder klein und die Farben begrenzt.
 
