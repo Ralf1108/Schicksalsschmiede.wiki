@@ -28,7 +28,7 @@ Eigene Bilder sind normale **PNG-Dateien** im Ordner `bilder/` deines Abenteuers
 | **Landkarte** | `karte ressourcen.x`, oben im Skript | 320 × 200 | höchstens 31 |
 | **Wände** im Dungeon | `wände marmor ressourcen.wand` | ein Ordner mit PNG | siehe unten |
 | **Häuser einer Stadt** | `"häuser": "ordner"` im Stadtplan | ein Ordner mit PNG | siehe unten |
-| **Ein einzelnes Haus** | Gebäudeart mit `"aussehen"`, siehe [Karten](Karten) | `vorne.png` und `seite.png` (oder `.jpg`), am besten 340 × 230, Haus füllt das ganze Bild | beliebig, Rechtsklick rechnet daraus die 20 Bilder |
+| **Ein einzelnes Haus** | Gebäudeart mit `"aussehen"`, siehe [Karten](Karten) | `vorne.png` und `seite.png` (oder `.jpg`), am besten 340 × 230, Haus füllt das ganze Bild | beliebig, Rechtsklick rechnet daraus die 20 Bilder, siehe [unten](#ein-eigenes-haus) |
 
 Das Spiel von 1992 zeigt 256 Farben auf 320 × 200 Punkten. Darum sind die Bilder klein und die Farben begrenzt.
 
@@ -39,6 +39,20 @@ Das Spiel von 1992 zeigt 256 Farben auf 320 × 200 Punkten. Darum sind die Bilde
 - **Mit dem Werkzeug aus dem Repo** (braucht Python): `python abenteuer/bild.py ort mein_bild.jpg bilder/tempel_alt.png` schneidet zu, verkleinert und setzt die Farben. Statt `ort` auch `portraet`, `gegenstand` oder `karte`.
 
 Stimmt etwas nicht, sagt die Prüfung genau was: falsche Größe, zu viele Farben, Datei fehlt.
+
+## Ein eigenes Haus
+
+Das Spiel braucht für jedes Haus 20 Bilder: gerade von vorn, schräg und aus der Ferne, in festen Größen. Die malt niemand von Hand. Du lieferst zwei Bilder, VS Code rechnet den Rest.
+
+1. Lege einen Ordner `bilder/gebaeude/mein_haus/` an.
+2. Lege hinein: `vorne.png` (die Seite mit der Tür) und `seite.png` (die anderen Seiten). JPG geht auch, etwa aus einem Malprogramm oder einer Bild-KI. Am besten 340 × 230 Bildpunkte, das Haus füllt das ganze Bild, das Dach als Streifen oben, ohne spitzen Giebel.
+3. **Rechtsklick** auf `vorne` oder `seite` (oder auf den Ordner) und **`Hausbilder aus vorne und seite rechnen`**. Ist eines der Bilder offen, geht es auch über den Knopf oben rechts.
+
+![Rechtsklick auf vorne.jpg in VS Code](bilder/vscode-hausbilder.png)
+
+Daneben entstehen `HOUSE1_00.png` bis `HOUSE1_19.png`. Ändert sich ein Bild, einfach noch einmal rechnen. Wie das Haus im Dorf steht, zeigt [Karten](Karten) unter „Eigene Gebäudearten“. Ein Beispiel ist das Haus des Stellmachers in der Mühle, aus zwei JPGs einer KI.
+
+Zum Abmalen: Rechtsklick auf `bilder/gebaeude`, `Häuser des Spiels als Vorlage auspacken`. Diese Vorlagen sind Bilder des Originals, sie bleiben bei dir und werden nie mit dem Abenteuer weitergegeben.
 
 ## Im Editor
 
