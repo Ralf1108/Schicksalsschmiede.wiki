@@ -28,13 +28,14 @@ Eigene Bilder sind normale **PNG-Dateien** im Ordner `bilder/` deines Abenteuers
 | **Landkarte** | `karte ressourcen.x`, oben im Skript | 320 × 200 | höchstens 31 |
 | **Wände** im Dungeon | `wände marmor ressourcen.wand` | ein Ordner mit PNG | siehe unten |
 | **Häuser einer Stadt** | `"häuser": "ordner"` im Stadtplan | ein Ordner mit PNG | siehe unten |
-| **Ein einzelnes Haus** | Gebäudeart mit `"aussehen"`, siehe [Karten](Karten) | `vorne.png` und `seite.png`, am besten 340 × 230, Haus füllt das ganze Bild | beliebig, Rechtsklick rechnet daraus die 20 Bilder |
+| **Ein einzelnes Haus** | Gebäudeart mit `"aussehen"`, siehe [Karten](Karten) | `vorne.png` und `seite.png` (oder `.jpg`), am besten 340 × 230, Haus füllt das ganze Bild | beliebig, Rechtsklick rechnet daraus die 20 Bilder |
 
 Das Spiel von 1992 zeigt 256 Farben auf 320 × 200 Punkten. Darum sind die Bilder klein und die Farben begrenzt.
 
 ## So bekommst du Größe und Farben hin
 
 - **Mit einem Malprogramm:** Bild zuschneiden, auf die Größe aus der Tabelle verkleinern, die Farben auf 31 verringern („indizierte Farben“), als PNG speichern. Das geht zum Beispiel mit GIMP, Aseprite oder Paint.NET.
+- **In VS Code** (am einfachsten, auch für JPG): Rechtsklick auf das Bild, `Als Spielbild umrechnen`, Art wählen. Daneben entsteht ein passendes PNG, aus `tempel.jpg` wird `tempel.png`.
 - **Mit dem Werkzeug aus dem Repo** (braucht Python): `python abenteuer/bild.py ort mein_bild.jpg bilder/tempel_alt.png` schneidet zu, verkleinert und setzt die Farben. Statt `ort` auch `portraet`, `gegenstand` oder `karte`.
 
 Stimmt etwas nicht, sagt die Prüfung genau was: falsche Größe, zu viele Farben, Datei fehlt.
