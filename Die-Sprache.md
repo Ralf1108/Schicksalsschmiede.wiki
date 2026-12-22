@@ -79,7 +79,7 @@ sonst
 |---|---|
 | `wenn` … `sonst wenn` … `sonst` | Bedingung |
 | `und`, `oder`, `nicht` | verknüpfen: `wenn auftrag und nicht ring_gefunden` |
-| `=`, `!=`, `<`, `>`, `<=`, `>=` | vergleichen, `=` und `!=` auch Texte: `wenn eingabe_text() = "Rabe"` |
+| `=`, `!=`, `<`, `>`, `<=`, `>=` | vergleichen, `=` und `!=` auch Texte: `wenn eingabe_text() = "Rabe"`. Groß und klein zählt nicht, genau vergleicht `exakt_gleich(a, b)` |
 | `+ - * / %` | rechnen, `+` verbindet auch Texte |
 | `wahr`, `falsch` | Ja und Nein: `tür_offen = wahr` |
 | `für jeden held` | Schleife über alle lebenden Helden |
