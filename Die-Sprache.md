@@ -91,7 +91,7 @@ sonst
 
 ## Befehle
 
-Ein Befehl steht ohne Klammern am Zeilenanfang oder mit Klammern, wenn du sein Ergebnis brauchst:
+Steht ein Befehl allein in der Zeile, sind die Klammern freiwillig. Brauchst du sein Ergebnis, müssen sie sein:
 
 ```
 schaden held, 2                       # Befehl ohne Ergebnis
