@@ -124,7 +124,7 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
   ],
   "kämpfe": [
     {
-      "nummer": 1,
+      "name": "spinnen",
       "feld": "spinnen",
       "ap": 10,
       "gegner": ["monster.höhlenspinne_stufe_1", "monster.höhlenspinne_stufe_1"]
@@ -164,10 +164,10 @@ Ein Kampf im Dungeon beginnt, wenn die Gruppe sein Feld betritt:
 
 | Schlüssel | Bedeutung |
 |---|---|
-| `nummer` | 1 bis 257, im Abenteuer nur einmal |
+| `name` | Name des Kampfs, im Abenteuer nur einmal. Im Skript heißt er `kämpfe.name` |
 | `feld` | hier beginnt der Kampf |
 | `flucht` | dort steht die Gruppe nach einer Flucht. Ohne Angabe: das Feld, von dem sie kam |
-| `ap` | Abenteuerpunkte für den Sieg |
+| `ap` | Abenteuerpunkte für den Sieg, ohne Angabe 0 |
 | `kampfplatz` | freiwillig: Gelände des Spiels, etwa `kampfplätze.dungeon_gewölbe`, oder eine Nummer von 1 bis 251. Ohne Angabe ein Raum im Dungeon |
 | `gegner` | 1 bis 20 Namen wie im Skript, `monster.oger`, auch eigene Monster |
 | `beute` | Gegenstände nach dem Sieg, wie im Skript: `gegenstände.heiltrank` |
@@ -177,11 +177,11 @@ Was vor dem Kampf gesagt wird, steht im Skript:
 
 ```
 dungeon keller "keller"
-  kampftext (kampf)                   # kampf ist die Nummer aus der Karte
-    wenn kampf = 1
+  kampftext (kampf)                   # welcher Kampf es ist
+    wenn kampf = kämpfe.spinnen
       ausgabe "Aus dem Dunkel krabbeln Spinnen!"
 ```
 
-Kämpfe außerhalb eines Dungeons stehen in `allgemein/kaempfe.json`, ohne `feld`, `flucht` und `ap`. Das Skript beginnt sie mit `kampf(nummer)`.
+Kämpfe außerhalb eines Dungeons stehen in `allgemein/kaempfe.json`, ohne `feld`, `flucht` und `ap`. Das Skript beginnt sie mit `kampf(kämpfe.name)`.
 
 **Ausführlich:** [daten.md im Repo](https://github.com/Ralf1108/Schicksalsschmiede/blob/modularisierung/docs/dsa-script/daten.md)

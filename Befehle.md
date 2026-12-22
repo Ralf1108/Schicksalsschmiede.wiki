@@ -56,6 +56,7 @@ antwort = frage("Was tut ihr?", "Still stehen und lauschen", "Laut rufen")
 |---|---|
 | `gib(gegenstand)` | die Gruppe erhält einen Gegenstand, 1 = angenommen |
 | `nimm_gruppe(gegenstand)` | nimmt der Gruppe einen ab, 1 = abgegeben, 0 = niemand hat ihn |
+| `nimm_held(held, gegenstand)` | nimmt ihn einem bestimmten Helden ab, 1 = abgegeben, 0 = er hat ihn nicht |
 | `anzahl_gruppe(gegenstand)` | wie viele Stück die Gruppe hat |
 | `besitzer(gegenstand)` | der erste Held, der ihn trägt, sonst -1 |
 | `gib_geld dukaten(2)` | Geld geben (mit Minus: nehmen) |
@@ -66,7 +67,7 @@ antwort = frage("Was tut ihr?", "Still stehen und lauschen", "Laut rufen")
 
 | Befehl | Wirkung |
 |---|---|
-| `kampf(nummer)` | beginnt einen Kampf aus der Karte und liefert den Ausgang: `wenn kampf(2) = kampfausgang.gewonnen`, auch `.verloren` und `.geflohen` |
+| `kampf(kämpfe.name)` | beginnt einen Kampf aus der Karte und liefert den Ausgang: `wenn kampf(kämpfe.räuber) = kampfausgang.gewonnen`, auch `.verloren` und `.geflohen` |
 
 Kämpfe auf einem Feld im Dungeon beginnen von selbst, siehe [Karten](Karten#kämpfe).
 

@@ -50,7 +50,7 @@ Ein Skript besteht aus Blöcken. Jeder Block sagt, **wann** seine Zeilen laufen.
 | `ort name "Titel", x, y` | – (fasst alles zu einem Ort zusammen) |
 | &nbsp;&nbsp;`stelle brunnen` | die Gruppe dieses Feld betritt, jedes Mal |
 | &nbsp;&nbsp;`stelle 10,5 einmal` | nur beim ersten Betreten |
-| &nbsp;&nbsp;`gebäude "Name"` | die Gruppe das Haus betritt |
+| &nbsp;&nbsp;`gebäude "Name"` | die Gruppe das Haus betritt, mit `einmal` dahinter nur beim ersten Mal |
 | `dungeon name "karte"` | – (fasst alles zu einem Dungeon zusammen) |
 | &nbsp;&nbsp;`stelle`, `truhe`, `kampftext` | Feld betreten, Truhe öffnen, vor einem Kampf |
 | `bei zeit_tag` | ein neuer Tag beginnt |
@@ -79,8 +79,9 @@ sonst
 |---|---|
 | `wenn` … `sonst wenn` … `sonst` | Bedingung |
 | `und`, `oder`, `nicht` | verknüpfen: `wenn auftrag und nicht ring_gefunden` |
-| `=`, `!=`, `<`, `>`, `<=`, `>=` | vergleichen |
-| `+ - * / %` | rechnen |
+| `=`, `!=`, `<`, `>`, `<=`, `>=` | vergleichen, `=` und `!=` auch Texte: `wenn eingabe_text() = "Rabe"` |
+| `+ - * / %` | rechnen, `+` verbindet auch Texte |
+| `wahr`, `falsch` | Ja und Nein: `tür_offen = wahr` |
 | `für jeden held` | Schleife über alle lebenden Helden |
 | `held.le`, `held.ae`, `held.talent[talente.klettern]` | Wert eines Helden: mit Punkt an dem Namen, der den Helden hält, hier `held` |
 | `für i von 1 bis 3` | Schleife mit Zähler |
@@ -124,8 +125,11 @@ nenne endgegner = monster.oger
 
 ## Werte in Texte setzen
 
+Mit `+` hängst du Texte und Zahlen aneinander, mit `format` setzt du sie in einen fertigen Satz:
+
 ```
 held = erster_held()
+ausgabe "Hallo " + name(held) + "!"
 ausgabe format("%s hat %d Dukaten gefunden.", name(held), 5)
 ```
 
@@ -172,7 +176,7 @@ dungeon keller "keller"
   truhe schatz
     schloss 3                         # Erschwernis beim Knacken
     inhalt schatz
-    geld silber(25)                   # ohne dukaten() oder silber() in Hellern
+    geld dukaten(1W6) + silber(5)     # auch gewürfelt, ohne dukaten() oder silber() in Hellern
     ap 5                              # Abenteuerpunkte
 ```
 
