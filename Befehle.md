@@ -27,6 +27,7 @@ antwort = frage("Was tut ihr?", "Still stehen und lauschen", "Laut rufen")
 | Befehl | Wirkung |
 |---|---|
 | `talentprobe(held, talent, erschwernis)` | würfelt eine Talentprobe. Als Bedingung reicht sie allein: `wenn talentprobe(...)` heißt „wenn sie gelingt“. Erschwernis 0 = normal, höher = schwerer |
+| `war_patzer()` | nach einer Probe: war sie ein Patzer? Am besten im `sonst` fragen |
 | `eigenschaftsprobe(held, eigenschaft, erschwernis)` | ebenso auf Mut, Klugheit, Körperkraft … |
 | `zauberprobe(held, zauber, erschwernis)` | ebenso auf einen Zauber |
 | `gruppenprobe(talent, erschwernis)` | die Helden versuchen es der Reihe nach. Ergebnis: der erste, dem es gelingt, sonst -1 |
@@ -57,7 +58,7 @@ antwort = frage("Was tut ihr?", "Still stehen und lauschen", "Laut rufen")
 | `gib(gegenstand)` | die Gruppe erhält einen Gegenstand, 1 = angenommen |
 | `nimm_gruppe(gegenstand)` | nimmt der Gruppe einen ab, 1 = abgegeben, 0 = niemand hat ihn |
 | `nimm_held(held, gegenstand)` | nimmt ihn einem bestimmten Helden ab, 1 = abgegeben, 0 = er hat ihn nicht |
-| `nimm_platz(held, plätze.kopf)` | nimmt weg, was der Held dort trägt, egal was es ist |
+| `leere_platz(held, plätze.kopf)` | nimmt weg, was der Held dort trägt, egal was es ist |
 | `anzahl_gruppe(gegenstand)` | wie viele Stück die Gruppe hat |
 | `besitzer(gegenstand)` | der erste Held, der ihn trägt, sonst -1 |
 | `gib_geld dukaten(2)` | Geld geben (mit Minus: nehmen) |
