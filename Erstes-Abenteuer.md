@@ -83,7 +83,7 @@ Und im Block `ort dorf` das Gespräch:
     antwort = frage("Der Müller mustert euch. „Was wollt ihr?“", "Um Essen bitten", "Wieder gehen")
     wenn antwort = 1
       held = bester_held(talente.feilschen)
-      wenn talentprobe(held, talente.feilschen, 0) > 0
+      wenn talentprobe(held, talente.feilschen, 0)
         mehl_bekommen = 1
         gib gegenstände.proviantpaket
         ausgabe format("%s findet die richtigen Worte. Der Müller gibt euch ein Proviantpaket.", name(held))
@@ -95,7 +95,7 @@ Und im Block `ort dorf` das Gespräch:
 |---|---|
 | `frage(…)` | zeigt Antworten zur Auswahl und liefert die Nummer der gewählten |
 | `bester_held(talente.feilschen)` | der Held mit dem höchsten Wert im Feilschen |
-| `talentprobe(held, talent, 0)` | würfelt wie im Spiel. Größer als 0 heißt gelungen. Die 0 ist die Erschwernis |
+| `talentprobe(held, talent, 0)` | würfelt wie im Spiel. Ja, wenn die Probe gelingt. Die 0 ist die Erschwernis |
 | `format("%s …", name(held))` | setzt den Namen des Helden in den Text |
 | `zurück` | beendet den Besuch vorzeitig. Am Ende des Blocks steht die Gruppe wieder vor dem Haus |
 

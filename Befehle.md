@@ -26,7 +26,7 @@ antwort = frage("Was tut ihr?", "Still stehen und lauschen", "Laut rufen")
 
 | Befehl | Wirkung |
 |---|---|
-| `talentprobe(held, talent, erschwernis)` | würfelt eine Talentprobe. Über 0 = gelungen. Erschwernis 0 = normal, höher = schwerer |
+| `talentprobe(held, talent, erschwernis)` | würfelt eine Talentprobe. Als Bedingung reicht sie allein: `wenn talentprobe(...)` heißt „wenn sie gelingt“. Erschwernis 0 = normal, höher = schwerer |
 | `eigenschaftsprobe(held, eigenschaft, erschwernis)` | ebenso auf Mut, Klugheit, Körperkraft … |
 | `zauberprobe(held, zauber, erschwernis)` | ebenso auf einen Zauber |
 | `gruppenprobe(talent, erschwernis)` | die Helden versuchen es der Reihe nach. Ergebnis: der erste, dem es gelingt, sonst -1 |
@@ -57,6 +57,7 @@ antwort = frage("Was tut ihr?", "Still stehen und lauschen", "Laut rufen")
 | `gib(gegenstand)` | die Gruppe erhält einen Gegenstand, 1 = angenommen |
 | `nimm_gruppe(gegenstand)` | nimmt der Gruppe einen ab, 1 = abgegeben, 0 = niemand hat ihn |
 | `nimm_held(held, gegenstand)` | nimmt ihn einem bestimmten Helden ab, 1 = abgegeben, 0 = er hat ihn nicht |
+| `nimm_platz(held, plätze.kopf)` | nimmt weg, was der Held dort trägt, egal was es ist |
 | `anzahl_gruppe(gegenstand)` | wie viele Stück die Gruppe hat |
 | `besitzer(gegenstand)` | der erste Held, der ihn trägt, sonst -1 |
 | `gib_geld dukaten(2)` | Geld geben (mit Minus: nehmen) |
@@ -121,7 +122,7 @@ Aus der Vorlage: ein Zauber an einer Stelle im Dungeon.
       wenn nicht kann_zaubern(held)
         ausgabe format("%s versteht nichts von Magie.", name(held))
         zurück
-      wenn zauberprobe(held, zauber.odem_arcanum, 0) > 0
+      wenn zauberprobe(held, zauber.odem_arcanum, 0)
         astral_verlust held, zauberkosten(zauber.odem_arcanum, 0)
         zeichen_gelesen = 1
         ausgabe format("%s deutet die Zeichen: ein Heiltrank liegt in der Nische.", name(held))

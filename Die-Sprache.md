@@ -157,7 +157,7 @@ Hier verrechnet man sich leicht. Darum gibt es fertige Befehle:
 | 5 Silber verlangen | `wenn bezahle(silber(5))` … `sonst` zu wenig Geld |
 | Gegenstand abgeben | `wenn nimm_gruppe(gegenstände.weinflasche)` … `sonst` niemand hat einen |
 | Irgendein Held schafft es | `held = gruppenprobe(talente.sinnesschärfe, 0)`, dann `wenn held >= 0` |
-| Jeder Held muss es schaffen | `für jeden held` und darin `wenn talentprobe(held, talente.klettern, 2) <= 0` |
+| Jeder Held muss es schaffen | `für jeden held` und darin `wenn nicht talentprobe(held, talente.klettern, 2)` |
 | Der Beste versucht es | `talentprobe(bester_held(talente.feilschen), talente.feilschen, 0)` |
 | Nachts | `wenn stunde() >= 20 oder stunde() < 6` |
 | Zeit vergeht | `zeit stunden(2)` |
