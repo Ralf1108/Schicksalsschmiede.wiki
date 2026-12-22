@@ -58,7 +58,7 @@ antwort = frage("Was tut ihr?", "Still stehen und lauschen", "Laut rufen")
 | `gib(gegenstand)` | die Gruppe erhält einen Gegenstand, 1 = angenommen |
 | `nimm_gruppe(gegenstand)` | nimmt der Gruppe einen ab, 1 = abgegeben, 0 = niemand hat ihn |
 | `nimm_held(held, gegenstand)` | nimmt ihn einem bestimmten Helden ab, 1 = abgegeben, 0 = er hat ihn nicht |
-| `leere_platz(held, plätze.kopf)` | nimmt weg, was der Held dort trägt, egal was es ist |
+| `nimm_held(held, plätze.kopf)` | nimmt weg, was der Held dort trägt, egal was es ist |
 | `anzahl_gruppe(gegenstand)` | wie viele Stück die Gruppe hat |
 | `besitzer(gegenstand)` | der erste Held, der ihn trägt, sonst -1 |
 | `gib_geld dukaten(2)` | Geld geben (mit Minus: nehmen) |
