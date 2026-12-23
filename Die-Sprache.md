@@ -20,6 +20,7 @@ Jedes Abenteuer beginnt so:
 ```
 dsa_script 0.9                        # Pflicht: Fassung der Sprache
 abenteuer "Der Keller der Witwe"      # Pflicht: der Titel
+stufe 1                               # für Helden ab dieser Stufe, ohne die Zeile 1
 
 beginn dorf, platz, nord              # wo ein neues Spiel beginnt: Ort, Feld, Blickrichtung
 ```

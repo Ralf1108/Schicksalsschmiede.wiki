@@ -38,6 +38,17 @@ Ein Fenster fasst 420 Zeichen. Verteile ihn auf mehrere `ausgabe`.
 **Die Probe misslingt immer**
 Kampftalente wie Schwerter würfelt das Spiel nicht, siehe [Grenzen](Grenzen). Sonst zeigt das Protokoll in VS Code jeden Wurf.
 
+## Beim Spielen
+
+**Kann ich meine Helden aus der Schicksalsklinge benutzen?**
+Ja, beim Start „Helden übernehmen“ wählen. Nach dem Abenteuer kommen sie mit ihrer neuen Erfahrung zurück, auch in einen Spielstand des Originals. Siehe [Helden mitbringen](Figuren-und-Dinge#helden-mitbringen).
+
+**„Helden übernehmen“ fehlt oder zeigt meinen Spielstand nicht**
+Gesucht wird im Ordner für Spielstände und im Spielordner. Im Browser sind es die Spielstände, die beim Wählen des Spielordners dabei waren oder dort gespeichert wurden. Der mitgelieferte Stand START zählt nicht.
+
+**Das Spiel fragt am Ende nicht nach meinem alten Spielstand**
+Dort müssen dieselben Helden stehen, und keiner darf mehr Erfahrung haben als jetzt.
+
 ## Im Browser
 
 **Mein Stand ist weg**

@@ -23,6 +23,7 @@ Wer lieber ohne Browser spielt: die Erweiterung in VS Code einbauen, das ZIP aus
 - [ ] Die Prüfung meldet keine Fehler. Hinweise hast du gelesen.
 - [ ] Du hast es einmal von Anfang bis Ende gespielt, mit einem **neuen Spiel**, nicht mit einem alten Spielstand.
 - [ ] Der Titel in `abenteuer "…"` stimmt.
+- [ ] Die Zeile `stufe` passt: Ab welcher Stufe ist es zu schaffen? Siehe [Helden mitbringen](Figuren-und-Dinge#helden-mitbringen).
 - [ ] **Keine Dateien des Originalspiels im Ordner.** Bilder, Musik und Daten des Spiels darfst du nicht weitergeben, auch nicht bearbeitet. Eigene Bilder müssen von dir sein.
 
 ## Eine neue Fassung herausgeben
