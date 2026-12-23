@@ -6,7 +6,7 @@ Das Spiel darunter ist von 1992. Manches ist darum begrenzt, anderes fehlt noch.
 
 | Teil | Stand |
 |---|---|
-| **Startgruppe** | immer die Gruppe des Originals oder Helden aus einem anderen Abenteuer. Eigene Startgruppen und Heldenerschaffung fehlen |
+| **Startgruppe** | immer die Gruppe des Originals oder Helden aus der Schicksalsklinge oder einem anderen Abenteuer. Eigene Startgruppen und Heldenerschaffung fehlen |
 | **Musik** | nur die 12 Stücke des Spiels, wählbar mit `musik` |
 | **Monster** | eigene Namen und Werte, aber Figur und Zauber kommen von einem Monster des Spiels |
 | **Begleiter** | eigene Namen, Porträts und Werte, alles Übrige von einem der sechs Begleiter des Spiels |

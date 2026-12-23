@@ -74,6 +74,20 @@ In der Karte steht es wie die Monster des Spiels in einem Kampf: `"gegner": ["mo
 
 Das Spiel bildet seine Sätze selbst: „**der** Ogerfürst greift an“, „Ihr findet **ein** Amulett“. Dafür braucht es das grammatische Geschlecht des Namens. Ohne die Zeile gilt das des Vorbilds, und aus einem Oger als Vorbild für „Spinnenkönigin“ würde „der Spinnenkönigin“.
 
+## Helden mitbringen
+
+Beim Start eines Abenteuers bietet das Spiel **HELDEN ÜBERNEHMEN** an: Helden aus einem beendeten Abenteuer oder aus einem Spielstand der Schicksalsklinge, mit Erfahrung, Ausrüstung und Geld. Der Spielstand wird nur gelesen.
+
+Nach dem Abenteuer geht es zurück: In der Schicksalsklinge beim Laden **HELDEN ZURÜCKHOLEN** wählen. Ort und Fortschritt bleiben, die Helden sind so stark wie am Ende des Abenteuers. Das geht nur mit unserem Spiel, etwa im Browser, nicht mit dem Original unter DOSBox.
+
+Für welche Helden dein Abenteuer gedacht ist, sagt eine Zeile in `start.abt`:
+
+```
+stufe 3
+```
+
+Zu schwache Helden nennt das Spiel beim Start, spielen dürfen sie trotzdem. [Einzelheiten](https://github.com/Ralf1108/Schicksalsschmiede/blob/modularisierung/docs/dsa-script/gegenstaende-figuren.md#helden-mitbringen)
+
 ## Gegenstände ins nächste Abenteuer mitnehmen
 
 Endet ein Abenteuer mit `abenteuer_ende`, legt das Spiel die Gruppe ab. Ein anderes Abenteuer kann sie beim Start mit **HELDEN ÜBERNEHMEN** aufnehmen, mit allem, was sie trägt, auch mit eigenen Gegenständen. So entstehen Fortsetzungen.
