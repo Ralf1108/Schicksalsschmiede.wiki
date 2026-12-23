@@ -78,7 +78,10 @@ Das Spiel bildet seine Sätze selbst: „**der** Ogerfürst greift an“, „Ihr
 
 Beim Start eines Abenteuers bietet das Spiel **HELDEN ÜBERNEHMEN** an: Helden aus einem beendeten Abenteuer oder aus einem Spielstand der Schicksalsklinge, mit Erfahrung, Ausrüstung und Geld. Der Spielstand wird nur gelesen.
 
-Nach dem Abenteuer geht es zurück: In der Schicksalsklinge beim Laden **HELDEN ZURÜCKHOLEN** wählen. Ort und Fortschritt bleiben, die Helden sind so stark wie am Ende des Abenteuers. Das geht nur mit unserem Spiel, etwa im Browser, nicht mit dem Original unter DOSBox.
+Nach dem Abenteuer geht es zurück. Ort und Fortschritt der Schicksalsklinge bleiben, die Helden sind so stark wie am Ende des Abenteuers:
+
+- **Am Ende des Abenteuers** fragt das Spiel, ob es sie in einen Spielstand der Schicksalsklinge schreiben soll. Den lädt danach auch das Original unter DOSBox. Die alte Datei bleibt als `.BAK` daneben.
+- **Oder später** in unserer Schicksalsklinge beim Laden **HELDEN ZURÜCKHOLEN** wählen. In VS Code startet sie der Befehl **Schicksalsklinge spielen**.
 
 Für welche Helden dein Abenteuer gedacht ist, sagt eine Zeile in `start.abt`:
 
