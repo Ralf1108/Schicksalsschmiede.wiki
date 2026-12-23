@@ -59,7 +59,7 @@ Der Rechner kann dein Abenteuer selbst durchspielen und prüfen, ob es lösbar b
 | `"hinein": [x, y]` | das Haus auf diesem Feld betreten |
 | `"geh": [x, y]` | im Dungeon dorthin laufen |
 | `"antworte": {"Teil der Frage": "Teil der Antwort"}` | auf Fragen antworten |
-| `"proben": "gelingen"` | ab hier gelingt jede Probe |
+| `"proben": "gelingen"` | ab hier gelingt jede Probe. Sonst `"misslingen"`, `"patzer"` oder `"würfeln"` (Anfang) |
 | `"kampf": "gewonnen"` | Ergebnis der Kämpfe, oder `"ausspielen"` |
 | `"erwarte": "TEXT"` | dieser Text muss erscheinen |
 
