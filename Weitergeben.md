@@ -30,8 +30,9 @@ Wer lieber ohne Browser spielt: die Erweiterung in VS Code einbauen, das ZIP aus
 
 Haben Mitspieler schon Spielstände, sollen die nach deiner Änderung weiter gehen:
 
-- Neue Merker, Texte und Stellen sind unkritisch.
-- Benennst du einen Merker um oder entfernst ihn, zähl die `version` im Skript hoch und beschreib in einem Block `umstellung`, was mit alten Spielständen geschehen soll.
+- Zähl bei jeder neuen Fassung die `version` im Skript hoch. Nur reine Textänderungen brauchen es nicht.
+- Neue Merker und Stellen brauchen sonst nichts.
+- Benennst du einen Merker um oder entfernst ihn, beschreib in einem Block `umstellung`, was mit alten Spielständen geschehen soll.
 
 Einzelheiten: [spielstaende.md im Repo](https://github.com/Ralf1108/Schicksalsschmiede/blob/modularisierung/docs/dsa-script/spielstaende.md).
 

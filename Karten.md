@@ -85,6 +85,8 @@ Im Editor: **F12** springt von `stelle fackel` ins Feld der Karte und zurück.
 
 ## Dungeon
 
+Das ist der Keller der Vorlage, etwas gekürzt. Kopier ihn nicht über ihre `orte/keller.json`: Dort gibt es zusätzlich das Feld `geheimwand` und den Kampf mit der Spinnenmutter, und das Skript der Vorlage braucht beide.
+
 ```json
 {
   "name": "Der Keller der Witwe",

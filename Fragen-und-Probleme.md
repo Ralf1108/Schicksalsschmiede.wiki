@@ -58,7 +58,7 @@ Dort müssen dieselben Helden stehen, und keiner darf mehr Erfahrung haben als j
 ## Im Browser
 
 **Mein Stand ist weg**
-Der Browser merkt sich den letzten Stand, aber nur, solange seine Daten nicht gelöscht werden. Darum regelmäßig „ZIP herunterladen“.
+Der Browser merkt sich den Stand jedes bearbeiteten Abenteuers, aber nur, solange seine Daten nicht gelöscht werden. Darum regelmäßig „ZIP herunterladen“.
 
 **Die Seite will meinen Spielordner**
 Sie braucht die Dateien deines Spiels, um es zu zeigen. Sie bleiben in deinem Browser und werden nicht hochgeladen.

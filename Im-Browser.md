@@ -38,7 +38,7 @@ Nach jedem Speichern merkt sich der Browser deinen Stand. Beim nächsten Besuch 
 
 ## Auf dem Handy
 
-Spielen geht, mit Knöpfen unter dem Bild: das Kreuz zum Laufen, „Menü“ für die Auswahl, „Beenden“ zurück zur Startseite. Der Editor liegt dort über dem Spiel und ist eher zum Nachsehen als zum Schreiben. ☰ blendet die Dateiliste ein und aus.
+Spielen geht, mit Knöpfen unter dem Bild: das Kreuz zum Laufen, „Menü“ für die Auswahl, „Beenden“ zurück zur Startseite. Der Editor liegt dort über dem Spiel und ist eher zum Nachsehen als zum Schreiben. ☰ blendet die Dateiliste ein und aus. Auf einem Tablet im Hochformat steht der Editor oben und das Spiel darunter.
 
 ## Nur ein Tab
 

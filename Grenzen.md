@@ -14,7 +14,7 @@ Das Spiel darunter ist von 1992. Manches ist darum begrenzt, anderes fehlt noch.
 | **Kampfplätze** | die 251 des Spiels, keine eigenen |
 | **Landkarte** | eigenes Bild ja, aber nicht größer als der Bildschirm (320 × 200) |
 | **Seewege** | fehlen für eigene Orte |
-| **Städte** | höchstens vier Hausformen |
+| **Häuser** | bis zu 16 eigene Aussehen je Stadt, der Umriss bleibt einer der vier des Spiels |
 | **Bewegte Bilder** | eigene Ortsbilder sind Standbilder |
 | **Menüs des Spiels** | bleiben deutsch, übersetzt werden nur deine Texte |
 
