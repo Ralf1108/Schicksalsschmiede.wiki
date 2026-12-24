@@ -21,8 +21,9 @@ Auf der [Webseite](https://ralf1108.github.io/Schicksalsschmiede/) läuft das Sp
 |---|---|
 | **Strg+S** oder „Speichern“ | speichert, prüft und lädt das Abenteuer im Spiel neu |
 | Liste links | alle Dateien deines Abenteuers, Ordner zum Auf- und Zuklappen |
-| „Neue Datei“ | legt ein Skript oder eine Karte an |
+| „Neue Datei“ | legt ein Skript, eine Karte oder eine andere Datei an, gleich im richtigen Ordner |
 | „Hochladen“ | Bilder und Dateien dazu. Auch per Ziehen in den Editor |
+| „Löschen“ | entfernt die offene Datei, nach Rückfrage |
 | „Prüfen ✓“ | zeigt das Ergebnis der Prüfung: ✓, ⚠ mit Hinweisen oder ✕ mit Fehlern |
 | Suchfeld | sucht in allen Dateien |
 | **ZIP herunterladen** | dein Abenteuer als ZIP, zum Sichern und Weitergeben |
@@ -33,11 +34,15 @@ Vorschläge, Hilfe unter der Maus, F12 und F2 gehen wie in VS Code.
 
 ## Dein Stand bleibt erhalten
 
-Nach jedem Speichern merkt sich der Browser deinen Stand. Beim nächsten Besuch steht er als „… (bearbeitet)“ in der Liste. Trotzdem gilt: **Lade ab und zu das ZIP herunter.** Wer die Daten des Browsers löscht, löscht auch den Stand.
+Nach jedem Speichern merkt sich der Browser deinen Stand. Beim nächsten Besuch steht er als „… (bearbeitet)“ in der Liste, auch mehrere Abenteuer nebeneinander. Trotzdem gilt: **Lade ab und zu das ZIP herunter.** Wer die Daten des Browsers löscht, löscht auch den Stand.
 
 ## Auf dem Handy
 
-Spielen geht, mit Knöpfen unter dem Bild. Der Editor liegt dort über dem Spiel und ist eher zum Nachsehen als zum Schreiben.
+Spielen geht, mit Knöpfen unter dem Bild: das Kreuz zum Laufen, „Menü“ für die Auswahl, „Beenden“ zurück zur Startseite. Der Editor liegt dort über dem Spiel und ist eher zum Nachsehen als zum Schreiben. ☰ blendet die Dateiliste ein und aus.
+
+## Nur ein Tab
+
+Das Spiel läuft immer nur in einem Tab, sonst würden sich die Spielstände überschreiben. Wählst du deinen Spielordner noch einmal, fragt die Seite, bevor sie Spielstände im Browser ersetzt.
 
 ## Browser oder VS Code?
 

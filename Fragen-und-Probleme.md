@@ -6,6 +6,12 @@ Die Erweiterung sucht im üblichen Ordner von GOG. Liegt dein Spiel woanders: St
 **Welche Fassung des Spiels brauche ich?**
 Die deutsche Fassung V3.02 von 1992, wie sie GOG als „Realms of Arkania 1+2“ verkauft. Die Neuauflage von 2013 ist ein anderes Spiel und passt nicht.
 
+**Windows oder der Virenschutz warnt vor dem Spiel**
+Das Programm ist nicht signiert. Der [Quelltext](https://github.com/Ralf1108/Schicksalsschmiede) ist offen.
+
+**VS Code ist englisch**
+Deutsch wird es mit dem „German Language Pack“ (Strg+Umschalt+X, `German` suchen). Nötig ist das nicht, die Befehle dieser Erweiterung sind deutsch.
+
 **F5 tut nichts**
 Ist der Ordner deines Abenteuers in VS Code geöffnet (Datei → Ordner öffnen) und liegt `start.abt` darin ganz oben? Fragt VS Code, ob du den Autoren des Ordners vertraust: Ja.
 

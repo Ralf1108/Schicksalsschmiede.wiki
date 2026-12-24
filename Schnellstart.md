@@ -4,7 +4,7 @@ Für Windows. Du brauchst drei Dinge, kein Git und keinen Compiler.
 
 1. **Das Spiel:** [Realms of Arkania 1+2 bei GOG](https://www.gog.com/game/realms_of_arkania_1_2) installieren. Nötig ist die deutsche Fassung V3.02, nicht die Neuauflage von 2013.
 2. **VS Code:** den kostenlosen Editor von [code.visualstudio.com](https://code.visualstudio.com/) installieren.
-3. **Die Erweiterung:** die Datei `dsa-script-….vsix` von der [Release-Seite](https://github.com/Ralf1108/Schicksalsschmiede/releases/latest) laden. In VS Code **Strg+Umschalt+P** drücken, `VSIX` tippen, „Erweiterungen: Aus VSIX installieren“ wählen und die Datei nehmen.
+3. **Die Erweiterung:** die Datei `dsa-script-….vsix` von der [Release-Seite](https://github.com/Ralf1108/Schicksalsschmiede/releases/latest) laden. In VS Code **Strg+Umschalt+P** drücken, `VSIX` tippen, „Erweiterungen: Aus VSIX installieren“ (englisch „Extensions: Install from VSIX…“) wählen und die Datei nehmen.
 
 In der Erweiterung steckt alles: das Spiel in der neuen Fassung, die Prüfung, eine Vorlage und Beispiele.
 

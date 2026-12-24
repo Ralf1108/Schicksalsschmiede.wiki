@@ -27,11 +27,12 @@ beginn dorf, platz, nord              # wo ein neues Spiel beginnt: Ort, Feld, B
 
 ## Merker: das Gedächtnis der Geschichte
 
-Ein Merker ist eine Zahl mit Namen. Er steht im Spielstand und beginnt mit 0.
+Ein Merker ist eine Zahl oder ein Text mit Namen. Er steht im Spielstand und beginnt mit 0.
 
 ```
 merker auftrag                        # 0 = noch nicht gefragt, 1 = angenommen
 merker preis = 5                      # mit Anfangswert
+merker losung = "Rabe"                # oder ein Text
 ```
 
 ```

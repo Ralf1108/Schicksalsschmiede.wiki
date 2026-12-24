@@ -29,7 +29,7 @@ bei neues_spiel
 
 Die Vorlage sammelt ihre Texte in `texte_de.json`. Schreibst du einen neuen Text ins Skript, erinnert dich eine gelbe Linie daran. Das Abenteuer läuft trotzdem. So räumst du auf:
 
-1. In `allgemein/texte_de.json` einen Eintrag anlegen: `"hufeisen": "Im Gras blinkt etwas."`
+1. In `allgemein/texte_de.json` einen Eintrag anlegen: `"hufeisen": "Im Gras blinkt etwas."`. Zwischen zwei Einträgen steht ein Komma, nach dem letzten keins.
 2. Im Skript den Namen benutzen: `ausgabe texte.hufeisen`
 
 ## Namen: allgemein/namen.json
